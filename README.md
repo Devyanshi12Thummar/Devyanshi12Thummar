@@ -15,16 +15,16 @@ You can click the Preview link to check your changes.
 🔹 Open to collaborating on **Real-World & Research-Based Projects**  
 🔹 Fun Fact: I love clean UI ✨ and debugging 😄  
 
-📫 Reach me: **devyanshithummar@gmail.com**  
+📫 Reach me: **devyanshi.thummar@gmail.com**  
 
 ---
 
 ## 🌐 Connect with Me  
 <p align="left">
-<a href="https://www.linkedin.com/in/devyanshi-thummar" target="_blank">
+<a href="https://github.com/Devyanshi12Thummar" target="_blank">
 <img src="https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white&style=for-the-badge"/>
 </a>
-<a href="mailto:devyanshithummar@gmail.com" target="_blank">
+<a href="mailto:devyanshi.thummar@gmail.com" target="_blank">
 <img src="https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white&style=for-the-badge"/>
 </a>
 </p>
